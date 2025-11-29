@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / Build Artifacts
+node_modules/
+dist/
+dist-ssr/
+build/
+bun.lockb
+
+# Local environment files
+*.local
+.env
+.env.*
+
+# OS / Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backups / Archives
+*.tar.gz
+*.zip
+
+# Databases and large files
+database.sql
+*.sqlite
+*.db
+
+# Temporary files
+*.tmp
+temp/
